@@ -1,7 +1,8 @@
 
 <div align="center">
-  <img src="ape-banner.png" alt="Awerial's Pack Editor" width="100%">
+  <img src="Awerial’s Pack Editor Banner.png" alt="Awerial's Pack Editor Banner" width="100%">
 </div>
+
 
 ![Modrinth](https://img.shields.io/badge/Available_on-Modrinth-1BD96A?style=for-the-badge&logo=modrinth&logoColor=white)
 ![Fabric](https://img.shields.io/badge/Mod_Loader-Fabric-EBCB7A?style=for-the-badge)
