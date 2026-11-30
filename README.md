@@ -2,7 +2,9 @@
 <div align="center">
   <img src="Awerial’s Pack Editor Banner.png" alt="Awerial's Pack Editor Banner" width="100%">
 </div>
-
+![Minecraft](https://img.shields.io/badge/Minecraft-Fabric-green)
+![License](https://img.shields.io/badge/License-APE--CL-blue)
+![Modrinth](https://img.shields.io/badge/Available-Modrinth-brightgreen)
 
 ![Modrinth](https://img.shields.io/badge/Available_on-Modrinth-1BD96A?style=for-the-badge&logo=modrinth&logoColor=white)
 ![Fabric](https://img.shields.io/badge/Mod_Loader-Fabric-EBCB7A?style=for-the-badge)
