@@ -10,6 +10,9 @@
 ![Modrinth](https://img.shields.io/badge/Available_on-Modrinth-1BD96A?style=for-the-badge&logo=modrinth&logoColor=white)
 ![Fabric](https://img.shields.io/badge/Mod_Loader-Fabric-EBCB7A?style=for-the-badge)
 ![Minecraft](https://img.shields.io/badge/Minecraft-Mod-2C2C2C?style=for-the-badge)
+
+[![Discord](https://img.shields.io/badge/Discord-Join_Community-5865F2?logo=discord&logoColor=white)](https://discord.gg/EbAdNUb6rF)
+
 ## Documentation
 
 | Guide | Description |
