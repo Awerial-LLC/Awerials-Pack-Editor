@@ -2,6 +2,21 @@
 <div align="center">
   <img src="ape-banner.png" alt="Awerial's Pack Editor" width="100%">
 </div>
+## Documentation
+
+| Guide | Description |
+|---|---|
+| [Installation Guide](docs/INSTALLATION.md) | How to install APE |
+| [Features](docs/FEATURES.md) | Complete feature overview |
+| [Minecraft Compatibility](docs/VERSIONS.md) | Supported Minecraft versions |
+| [Frequently Asked Questions](docs/FAQ.md) | Common questions and answers |
+| [Community](docs/COMMUNITY.md) | Community guidelines and support |
+| [Release Checklist](docs/RELEASE_CHECKLIST.md) | Release preparation |
+| [Changelog](CHANGELOG.md) | Version history |
+| [Privacy Policy](PRIVACY.md) | Privacy information |
+| [Security Policy](SECURITY.md) | Reporting security issues |
+| [Contributing](CONTRIBUTING.md) | Contribution guidelines |
+| [License](LICENSE) | APE license terms |
 
 ![Modrinth](https://img.shields.io/badge/Available_on-Modrinth-1BD96A?style=for-the-badge&logo=modrinth&logoColor=white)
 ![Fabric](https://img.shields.io/badge/Mod_Loader-Fabric-EBCB7A?style=for-the-badge)
