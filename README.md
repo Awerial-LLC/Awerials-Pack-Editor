@@ -28,7 +28,7 @@
 | [Security Policy](SECURITY.md) | Reporting security issues |
 | [Contributing](CONTRIBUTING.md) | Contribution guidelines |
 | [License](LICENSE) | APE license terms |
-
+- [Troubleshooting](docs/TROUBLESHOOTING.md)
 
 # Awerial's Pack Editor (APE)
 
