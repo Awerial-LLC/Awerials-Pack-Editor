@@ -1,0 +1,12 @@
+
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Community Discussions
+    url: https://github.com/testaccount5123/Awerials-Pack-Editor/discussions
+    about: Ask questions, share ideas, or discuss Awerial's Pack Editor with the community.
+  - name: 🌐 Official Website
+    url: https://awerial.awerial.workers.dev
+    about: Visit the official Awerial's Pack Editor website.
+  - name: 📥 Download APE
+    url: https://modrinth.com/mod/ape
+    about: Download Awerial's Pack Editor from Modrinth.
