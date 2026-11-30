@@ -103,6 +103,10 @@ Awerial's Pack Editor is distributed under its own custom license. See [LICENSE]
 
 Awerial's Pack Editor is an independent Minecraft modification. It is not affiliated with, endorsed by, or associated with Mojang Studios or Microsoft.
 
+## Affiliate Disclosure
+
+Some links may be affiliate links. If you purchase through them, I may earn a commission at no additional cost to you.
+
 ---
 
 <p align="center">
