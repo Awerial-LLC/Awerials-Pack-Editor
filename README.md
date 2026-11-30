@@ -1,3 +1,8 @@
+![Modrinth](https://img.shields.io/badge/Available_on-Modrinth-1BD96A?style=for-the-badge&logo=modrinth&logoColor=white)
+![Fabric](https://img.shields.io/badge/Mod_Loader-Fabric-EBCB7A?style=for-the-badge)
+![Minecraft](https://img.shields.io/badge/Minecraft-Mod-2C2C2C?style=for-the-badge)
+
+
 # Awerial's Pack Editor (APE)
 
 <p align="center">
