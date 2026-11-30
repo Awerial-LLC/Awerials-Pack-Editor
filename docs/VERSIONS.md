@@ -3,7 +3,7 @@
 Awerial's Pack Editor supports multiple Minecraft versions through separate mod releases.
 
 ## Supported Versions
-
+> **Latest release:** APE v1.45.7 is available for all supported Minecraft versions listed below.
 | Minecraft Version | Support |
 |---|---|
 | 26.3 | Supported |
