@@ -1,0 +1,27 @@
+
+changelog:
+  exclude:
+    labels:
+      - ignore-for-release
+      - duplicate
+    authors:
+      - github-actions[bot]
+
+categories:
+  - title: 🚀 New Features
+    labels:
+      - enhancement
+      - feature
+
+  - title: 🐛 Bug Fixes
+    labels:
+      - bug
+      - fix
+
+  - title: 📚 Documentation
+    labels:
+      - documentation
+
+  - title: ⚙️ Other Changes
+    labels:
+      - "*"
