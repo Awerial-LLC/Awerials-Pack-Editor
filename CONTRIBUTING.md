@@ -41,3 +41,9 @@ Contributing, accessing the repository, or opening an issue does not grant permi
 - Avoid spam or unrelated content.
 
 Thank you for helping improve Awerial's Pack Editor.
+
+## Contributors
+
+### Awerial
+
+Development, maintenance, and project resources by [Awerial](https://modrinth.com/organization/awerial). [Awerial LLC](https://github.com/Awerial-LLC).
